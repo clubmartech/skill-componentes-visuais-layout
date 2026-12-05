@@ -1,0 +1,279 @@
+{
+  "versao": 1,
+  "atualizado_em": "2026-11-26",
+  "natureza": "Padrões editoriais de composição; não limites universais das plataformas.",
+  "presets": {
+    "blog-interno": {
+      "largura": 1600,
+      "altura": 900,
+      "proporcao": "16:9",
+      "composicao": "Horizontal; fluxo da esquerda para a direita, comparativo lado a lado ou ciclo amplo. Até 6 nós; dividir se a leitura móvel falhar."
+    },
+    "blog-interno-vertical": {
+      "largura": 1080,
+      "altura": "conforme o conteúdo",
+      "proporcao": "vertical",
+      "composicao": "Linha do tempo com mais de 6 itens: trilho vertical à esquerda, um cartão por item com ano, nome e descrição curta de uma ou duas linhas."
+    },
+    "blog-capa": {
+      "largura": 1600,
+      "altura": 900,
+      "proporcao": "16:9",
+      "composicao": "Assunto reconhecível sem depender de texto; ponto focal protegido do recorte do tema do CMS."
+    },
+    "thumbnail-mascote": {
+      "largura": 1536,
+      "altura": 1024,
+      "proporcao": "3:2",
+      "composicao": "Preservar o personagem e o estilo aprovados; cena mostra comportamento e mecanismo, sem objetos associados apenas ao nome do conceito."
+    },
+    "stories": {
+      "largura": 1080,
+      "altura": 1920,
+      "proporcao": "9:16",
+      "composicao": "Uma mensagem; empilhar 2–3 etapas; CTA dentro da área protegida. Dividir ciclos densos em sequência."
+    },
+    "feed": {
+      "largura": 1080,
+      "altura": 1350,
+      "proporcao": "4:5",
+      "composicao": "Uma ideia; comparação em duas colunas, checklist curto, ciclo de 3–5 nós ou diagrama simples."
+    },
+    "feed-quadrado": {
+      "largura": 1080,
+      "altura": 1080,
+      "proporcao": "1:1",
+      "composicao": "Uma relação ou frase visual; reduzir conteúdo em vez de encolher tipografia."
+    },
+    "carrossel-instagram": {
+      "largura": 1080,
+      "altura": 1350,
+      "proporcao": "4:5",
+      "composicao": "Gancho, desenvolvimento com uma ideia por página, aplicação e fechamento; mesma proporção e posições em toda sequência."
+    },
+    "linkedin-feed": {
+      "largura": 1200,
+      "altura": 1500,
+      "proporcao": "4:5",
+      "composicao": "Conteúdo educativo orgânico: tese, relação visual e aplicação; validar a prévia desktop e móvel."
+    },
+    "linkedin-link": {
+      "largura": 1200,
+      "altura": 628,
+      "proporcao": "1200:628",
+      "composicao": "Preview de link ou imagem horizontal; poucos rótulos, assunto e marca protegidos do crop."
+    },
+    "linkedin-documento": {
+      "largura": 1080,
+      "altura": 1350,
+      "proporcao": "4:5",
+      "composicao": "Carrossel orgânico em PDF: páginas homogêneas, texto selecionável quando possível, fontes incorporadas, ordem e cortes conferidos."
+    },
+    "linkedin-anuncio-quadrado": {
+      "largura": 1200,
+      "altura": 1200,
+      "proporcao": "1:1",
+      "composicao": "Anúncio de imagem única com cobertura desktop/móvel; prévia no Campaign Manager obrigatória."
+    },
+    "linkedin-carrossel-anuncio": {
+      "largura": 1080,
+      "altura": 1080,
+      "proporcao": "1:1",
+      "composicao": "Anúncio: 2–10 cards; não confundir com PDF orgânico."
+    },
+    "banner-site": {
+      "largura": 1920,
+      "altura": 640,
+      "proporcao": "3:1",
+      "composicao": "Título e visual em duas áreas; reservar espaço conforme o container real; recompor para móvel."
+    },
+    "faixa-site": {
+      "largura": 1920,
+      "altura": 320,
+      "proporcao": "6:1",
+      "composicao": "Uma frase e um símbolo; não colocar ciclo completo ou parágrafo."
+    },
+    "email-faixa": {
+      "largura": 1200,
+      "altura": 300,
+      "proporcao": "4:1",
+      "composicao": "Imagem exibida a aproximadamente 600 px; texto essencial também no HTML do e-mail."
+    },
+    "popup": {
+      "largura": 900,
+      "altura": 1000,
+      "proporcao": "9:10",
+      "composicao": "Gancho, benefício e um CTA; imagem é protótipo. Popup real deve usar texto e botão acessíveis no HTML, sem impedir rolagem móvel."
+    },
+    "banner-promocional": {
+      "largura": 1600,
+      "altura": 900,
+      "proporcao": "16:9",
+      "composicao": "Promessa e CTA reais; condições só quando fornecidas e verificadas, nunca inventar oferta."
+    },
+    "sidebar": {
+      "largura": 600,
+      "altura": 1200,
+      "proporcao": "1:2",
+      "composicao": "Export 2× para exibição 300×600; título curto e um CTA; conferir tamanho exibido."
+    },
+    "funil-editorial": {
+      "largura": 1200,
+      "altura": 1600,
+      "proporcao": "3:4",
+      "composicao": "Três etapas verticais com relação explícita; larguras qualitativas, sem sugerir conversões medidas."
+    },
+    "diagrama-mestre": {
+      "largura": 1320,
+      "altura": 1200,
+      "proporcao": "11:10",
+      "composicao": "Arquivo de trabalho para ciclos e fluxos; recompor para o destino, não publicar universalmente neste tamanho."
+    }
+  },
+  "estruturas": {
+    "comparacao": {
+      "quando": "Duas alternativas",
+      "configuracao": "2 colunas espelhadas; mesmos objetos, pesos e tamanhos; diferenças só nas variáveis explicadas."
+    },
+    "checklist": {
+      "quando": "Ações verificáveis",
+      "configuracao": "3–5 cards; verbos curtos; sequência apenas se existir ordem real."
+    },
+    "grade-bento": {
+      "quando": "Conceitos independentes",
+      "configuracao": "3–6 itens; célula dominante no bento; nenhuma seta sem relação."
+    },
+    "ciclo": {
+      "quando": "Processo recorrente",
+      "configuracao": "3–5 nós; sentido único; último nó volta ao primeiro; centro resume o propósito, sem competir com as etapas."
+    },
+    "loop-feedback": {
+      "quando": "Resultado modifica uma etapa anterior",
+      "configuracao": "Linha principal de 3–4 nós e retorno fora dos cards; identificar o que volta e para onde."
+    },
+    "fluxo-linear": {
+      "quando": "Etapas ordenadas",
+      "configuracao": "3–6 nós; setas da borda de origem à borda de destino; leitura horizontal no blog, vertical em stories."
+    },
+    "fluxograma-decisao": {
+      "quando": "Pergunta altera o caminho",
+      "configuracao": "Losango com pergunta; saídas Sim/Não ou critérios explícitos; cada ramo com destino."
+    },
+    "swimlanes": {
+      "quando": "Responsabilidades diferentes",
+      "configuracao": "2–3 raias identificadas por ator; nós dentro da raia; passagem entre atores visível."
+    },
+    "bifurcacao-convergencia": {
+      "quando": "Alternativas depois avaliadas",
+      "configuracao": "Uma entrada, 2 ramos equivalentes e junção clara; não inventar resultado de teste A/B."
+    },
+    "radial": {
+      "quando": "Hub conecta sistemas",
+      "configuracao": "Centro dominante e 3–5 satélites; distinguir vínculo, direção e troca bidirecional; não chamar de ciclo."
+    },
+    "arvore-decisao": {
+      "quando": "Escolha entre resultados",
+      "configuracao": "Raiz com critério e 2–3 saídas nomeadas; cores diferenciam opções, não julgam universalmente a resposta."
+    },
+    "funil": {
+      "quando": "Etapas de progressão",
+      "configuracao": "3–4 trapézios; texto dentro da forma real; área não representa volume sem dado e escala."
+    },
+    "linha-tempo": {
+      "quando": "Fatos com ordem temporal",
+      "configuracao": "Marcos e intervalos só quando conhecidos; fonte em datas e quantidades. Até 6 itens: horizontal no blog. Mais de 6: vertical (blog-interno-vertical), com descrição curta de cada item (26/11/2026)."
+    },
+    "geometria": {
+      "quando": "Organizar relações conceituais",
+      "configuracao": "Círculo, losango, trapézio ou bloco inclinado com significado explícito; texto legível sem inclinação desnecessária."
+    },
+    "mockup": {
+      "quando": "Mostrar uso ou estado de interface",
+      "configuracao": "Simulação identificada; captura real quando disponível; nunca apresentar UI inventada como print de produto."
+    },
+    "banner-faixa-popup": {
+      "quando": "Chamar para uma ação",
+      "configuracao": "Uma mensagem dominante e um CTA; grafismo apoia a hierarquia; adaptação ao container real."
+    }
+  },
+  "tokens": {
+    "fonte": "fontes.texto do marca.json (padrão Inter)",
+    "titulo_peso": 600,
+    "corpo_peso": 400,
+    "card_alinhamento_vertical": "center",
+    "raio_percentual_largura": [
+      1.5,
+      2.5
+    ],
+    "gap_percentual_largura": [
+      2,
+      3
+    ],
+    "margem_percentual_largura": [
+      4,
+      6
+    ],
+    "cores": [
+      "#7B63FF",
+      "#9B8AFF",
+      "#4B3C9C",
+      "#5BFCAF",
+      "#DAFF8D",
+      "#94ABFF",
+      "#FC7EBB",
+      "#FF3A90",
+      "#0D81FF",
+      "#BC83FF",
+      "#7CDEF8",
+      "#2C4EF6",
+      "#FE766D",
+      "#FF4040",
+      "#000000",
+      "#FFFFFF"
+    ]
+  },
+  "safe_area": {
+    "stories": {
+      "referencia": [
+        1080,
+        1920
+      ],
+      "topo": 250,
+      "baixo": 350,
+      "laterais": 60,
+      "natureza": "Reserva editorial conservadora; confirmar overlay da interface/CTA na prévia real, não especificação Meta verificada."
+    }
+  },
+  "efeitos": [
+    "limpo",
+    "textura",
+    "profundidade",
+    "neon",
+    "grafismos"
+  ],
+  "qa": {
+    "centro_vertical_tolerancia_px": 1,
+    "medir_no_tamanho_final": true,
+    "revisar_todos_estados": true,
+    "setas_nao_cruzam_texto": true,
+    "revisao_semantica_obrigatoria": true
+  },
+  "politica_substituicao_cor": {
+    "acao": "substituir_cor_primaria_nos_elementos",
+    "preservar_fundo": true,
+    "fundo_colorido": "somente_com_pedido_explicito_de_fundo_colorido",
+    "logo": "preservar_oficial",
+    "emojis": "preservar_cores_nativas",
+    "contraste": "verificar_apos_substituir",
+    "elementos": [
+      "linhas",
+      "contornos",
+      "titulos",
+      "nos",
+      "destaques",
+      "grafismos",
+      "efeitos"
+    ]
+  },
+  "corrigido_em": "2026-10-08"
+}

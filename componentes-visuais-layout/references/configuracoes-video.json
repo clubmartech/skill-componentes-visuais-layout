@@ -1,0 +1,102 @@
+{
+  "versao": 1,
+  "atualizado_em": "2026-10-08",
+  "herda": "configuracoes-visuais.json",
+  "escopo": "Design compartilhado mais direção temporal própria; presets não comprovam suporte do renderer.",
+  "presets": {
+    "vertical": {
+      "largura": 1080,
+      "altura": 1920,
+      "proporcao": "9:16",
+      "destinos": [
+        "stories",
+        "reels",
+        "shorts"
+      ]
+    },
+    "horizontal": {
+      "largura": 1920,
+      "altura": 1080,
+      "proporcao": "16:9",
+      "destinos": [
+        "blog",
+        "aula",
+        "youtube",
+        "linkedin-horizontal"
+      ]
+    },
+    "feed": {
+      "largura": 1080,
+      "altura": 1350,
+      "proporcao": "4:5",
+      "destinos": [
+        "feed",
+        "linkedin-vertical"
+      ]
+    },
+    "quadrado": {
+      "largura": 1080,
+      "altura": 1080,
+      "proporcao": "1:1",
+      "destinos": [
+        "feed-quadrado"
+      ]
+    }
+  },
+  "safe_area_vertical": {
+    "referencia": [
+      1080,
+      1920
+    ],
+    "topo": 250,
+    "baixo": 380,
+    "esquerda": 80,
+    "direita": 140,
+    "natureza": "Reserva editorial baseada na composição de vídeo da marca; conferir UI, legendas e rosto no destino."
+  },
+  "beat_campos": [
+    "funcao",
+    "emocao",
+    "estado_inicial",
+    "entrada",
+    "permanencia",
+    "saida",
+    "ancora_fala",
+    "ancora_som"
+  ],
+  "invariantes": {
+    "card_texto_vertical": "centro_local_no_estado_legivel",
+    "emojis": "familia_consistente_equivalentes_em_toda_cena",
+    "conectores": "direcao_e_relacao_preservadas",
+    "logo": "oficial_sem_redesenho",
+    "max_elementos_dominantes_animando": 2
+  },
+  "motion_referencia": "roteiro-motion-design/references/design-de-movimento.md; producao-de-video/references/regras-de-movimento.md",
+  "fps_codec": "definir_por_midia_executor_e_destino",
+  "qa": [
+    "quadros_representativos",
+    "trajetorias",
+    "preview_movel",
+    "reproducao_com_audio",
+    "verificadores_existentes",
+    "mp4_final"
+  ],
+  "politica_substituicao_cor": {
+    "acao": "substituir_cor_primaria_nos_elementos",
+    "preservar_fundo": true,
+    "fundo_colorido": "somente_com_pedido_explicito_de_fundo_colorido",
+    "logo": "preservar_oficial",
+    "emojis": "preservar_cores_nativas",
+    "contraste": "verificar_apos_substituir",
+    "elementos": [
+      "linhas",
+      "contornos",
+      "titulos",
+      "nos",
+      "destaques",
+      "grafismos",
+      "efeitos"
+    ]
+  },
+  "corrigido_em": "2026-10-08"
+}
